@@ -10,16 +10,14 @@
 
 ---
 
-<p align="center">
-  <b>💻 Developer passionate about building web applications, tools, and projects that solve real problems.</b>
-</p>
+<p align="center"><b>💻 Developer passionate about building web applications, tools, and projects that solve real problems.</b></p>
 
 ---
 
 ## 🛠️ Technologies & Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,php,laravel,python,git,github,vscode,docker,mysql,postgres,svelte,vite" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,python,supabase,vercel,git,github,vscode" />
 </p>
 
 ### 📊 Most Used Languages
@@ -30,22 +28,15 @@
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Public Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**expense-tracker**](https://github.com/hugoaldaa/expense-tracker) | Personal finance tracker to manage expenses and budgets. | TypeScript, React, Node.js |
-| [**cv-hugoalda**](https://github.com/hugoaldaa/cv-hugoalda) | My personal portfolio / CV built with React. | TypeScript, React, Vite |
-| [**cena-democratica**](https://github.com/hugoaldaa/cena-democratica) | Democratic dinner voting app. | TypeScript, Next.js, Supabase |
-| [**la-flama**](https://github.com/hugoaldaa/la-flama) | Restaurant website with menu, reservations and gallery. | JavaScript, React, Vite |
-| [**G02-GoogleMaps**](https://github.com/hugoaldaa/G02-GoogleMaps) | Google Maps integration project. | PHP, Laravel, JavaScript |
-| [**fixitnow**](https://github.com/hugoaldaa/fixitnow) | Service/repair request platform. | PHP, JavaScript |
-| [**gauntlet**](https://github.com/hugoaldaa/gauntlet) | Python tool for generating definitions and catalogs. | Python |
-| [**J.A.R.V.I.S**](https://github.com/hugoaldaa/J.A.R.V.I.S) | Assistant project built with Python. | Python |
-| [**minecraft-local-server-app**](https://github.com/hugoaldaa/minecraft-local-server-app) | Local Minecraft server manager. | JavaScript |
-| [**app-estadisticas**](https://github.com/hugoaldaa/app-estadisticas) | Statistics dashboard application. | JavaScript, TypeScript |
-| [**sospedra**](https://github.com/hugoaldaa/sospedra) | Web project with custom JS logic. | JavaScript |
-| [**Guia-Repsol-Proyecto**](https://github.com/hugoaldaa/Guia-Repsol-Proyecto) | Restaurant guide built with Laravel. | PHP, Laravel |
+| [**minecraft-local-server-app**](https://github.com/hugoaldaa/minecraft-local-server-app) | Desktop application to manage local Minecraft servers. Compatible with Vanilla, Paper, Spigot, Bukkit, Fabric, and Forge. | JavaScript |
+| [**cena-democratica**](https://github.com/hugoaldaa/cena-democratica) | Democratic dinner voting app to decide where and what to eat with friends. | TypeScript, Next.js, Supabase |
+| [**cv-hugoalda**](https://github.com/hugoaldaa/cv-hugoalda) | Personal portfolio / CV built with React and TypeScript. | TypeScript, React, Vite |
+| [**J.AR.V.I.S**](https://github.com/hugoaldaa/J.AR.V.I.S) | Assistant project developed with Python. | Python |
+| [**sospedra**](https://github.com/hugoaldaa/sospedra) | Web project with custom JavaScript logic and styling. | JavaScript, CSS |
 
 ---
 
@@ -71,6 +62,4 @@
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
-</p>
+<p align="center"><b>Thanks for visiting my profile! ⭐</b></p>
