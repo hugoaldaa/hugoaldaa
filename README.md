@@ -32,7 +32,7 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**minecraft-local-server-app**](https://github.com/hugoaldaa/minecraft-local-server-app) | Desktop application to manage local Minecraft servers. Compatible with Vanilla, Paper, Spigot, Bukkit, Fabric, and Forge. | JavaScript |
+| [**minecraft-local-server-app**](https://github.com/hugoaldaa/minecraft-local-server-app) | Desktop application to manage local Minecraft servers. Compatible with Vanilla, Paper, Spigot, Bukkit, Fabric, and Forge. | JavaScript, Sqlite |
 | [**cena-democratica**](https://github.com/hugoaldaa/cena-democratica) | Democratic dinner voting app to decide where and what to eat with friends. | TypeScript, Next.js, Supabase |
 | [**cv-hugoalda**](https://github.com/hugoaldaa/cv-hugoalda) | Personal portfolio / CV built with React and TypeScript. | TypeScript, React, Vite |
 | [**J.AR.V.I.S**](https://github.com/hugoaldaa/J.AR.V.I.S) | Assistant project developed with Python. | Python |
@@ -46,7 +46,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=hugoaldaa&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub stats"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hugoaldaa&theme=tokyonight" alt="GitHub streak"/>
 </p>
-
+<br>
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=hugoaldaa&theme=onedark&no-frame=true&no-bg=true&margin-w=4&margin-h=4" alt="GitHub trophies"/>
 </p>
